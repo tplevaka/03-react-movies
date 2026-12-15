@@ -1,0 +1,26 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(195px, 100%), 1fr));
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+.card {
+  cursor: pointer;
+}
+.card:hover {
+  color: #65f4d2;
+}
+.card img,
+.card span {
+  display: grid;
+  width: 100%;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+  border-radius: 10px;
+  place-items: center;
+  background: #253146;
+}
+.title {
+  font-size: 17px;
+}
